@@ -1,4 +1,4 @@
-* ### Is this app safe?
+* ### 🔒 Is this app safe?
 
 Yes, it is completely safe. The application uses your local computer to retrieve your note contents and saves them directly to your local filesystem.
 It does not send your data to any external servers and does not communicate with third-party services.*
