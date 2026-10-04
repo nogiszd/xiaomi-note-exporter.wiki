@@ -10,7 +10,6 @@ Download **[latest release](https://github.com/nogiszd/xiaomi-note-exporter/rele
 
 Depending on OS that you're using, you should download appropriate installer of the app.
 
-> **Warning!**
-
-On **Windows machines**, the installer **can trigger** Windows SmartScreen because the code is unsigned.  
-In that case you can click **More info** and **Run anyway**.
+> [!WARNING]
+> On **Windows machines**, the installer **can trigger** Windows SmartScreen because the code is unsigned.  
+> In that case you can click **More info** and **Run anyway**.
