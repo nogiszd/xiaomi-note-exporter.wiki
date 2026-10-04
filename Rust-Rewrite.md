@@ -1,4 +1,4 @@
-Version `v2.0.0` is a complete rewrite of the application in Rust. The project has evolved from a CLI tool into a fully-featured graphical application.
+Version `v2.0.0` is a complete rewrite of the application in **🦀 Rust**. The project has evolved from a CLI tool into a fully-featured graphical application.
 
 This release marks a major development milestone, significantly streamlining the export process by eliminating redundant dependencies:
 
