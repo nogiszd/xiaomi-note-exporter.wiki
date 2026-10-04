@@ -1,6 +1,6 @@
 **DISCLAIMER: This software will work only if you have your notes stored on [Mi Cloud](https://i.mi.com/)**
 
-## Normal usage:
+## Normal usage
 
 1.  Launch the app - you will be greeted with main screen.
 2.  Main tab allows you to input a Mi Cloud domain (if it differs than default one), choose if you want to split notes, and whether you want to export the images.
