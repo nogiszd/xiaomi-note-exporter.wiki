@@ -1,4 +1,4 @@
-## 🗓️ History:
+## 🗓️ History
 
 App allows you to see history of your exports.  
 Files and export results are stored in OS's default Documents directory.
