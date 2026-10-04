@@ -1,10 +1,10 @@
-## Prerequesities: 
+## 📦 Prerequesities
 
 - **Windows machine**
 - **MacOS machine** _(support coming soon)_
 - **Linux machine** _(support coming soon)_
 
-## Setup:
+## ⚙️ Setup
 
 Download **[latest release](https://github.com/nogiszd/xiaomi-note-exporter/releases/latest)**, install the app as prompted, and launch.
 
