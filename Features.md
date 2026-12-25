@@ -11,7 +11,7 @@ Linux: XDG_DOCUMENTS_DIR
 MacOS: $HOME/Documents
 ```
 
-![History tab](https://i.imgur.com/HKBbi7B.png)
+![History tab](https://raw.githubusercontent.com/nogiszd/xiaomi-note-exporter/master/docs/history.png)
 
 App creates a folder named `Xiaomi Note Exporter` in your default Documents directory.
 
@@ -20,6 +20,8 @@ Each export has few actions, that are described below:
 1. View - you can preview the markdown file (or multiple if export was selected as "split"), and here you can make manual edits, or convert them to JSON.
 2. Open directory - it will open directory where the file/folder is stored.
 3. Delete - you can delete the entry from the history, pop-up will ask you if you want to delete produced files too.
+
+![Exported files](https://raw.githubusercontent.com/nogiszd/xiaomi-note-exporter/master/docs/viewer.png)
 
 ## 🗒️ Note splitting
 
@@ -39,12 +41,12 @@ It is selected by default, but user can choose not to export them.
 
 Third `Converter` tab is a tool that allows user to select a file (or folder if notes were split) and convert them to JSON format.
 
-![Converter tab](https://i.imgur.com/aFFjwCr.png)
+![Converter tab](https://raw.githubusercontent.com/nogiszd/xiaomi-note-exporter/master/docs/converter.png)
 
 ## ⚙️ Settings
 
 App has built in settings tab, that allows user to choose default export directory (instead of default created in Documents folder), and to choose theme (default is system deferred).
 
-This tab also has an update checker, for user convenience, without leaving app, you can check if your app is up to date.
+This tab also has an update checker, for user convenience, without leaving app, you can check if your app is up to date. On Windows, you can also install the update from there.
 
-![Settings tab](https://i.imgur.com/Lyaoldl.png)
+![Settings tab](https://raw.githubusercontent.com/nogiszd/xiaomi-note-exporter/master/docs/settings.png)
